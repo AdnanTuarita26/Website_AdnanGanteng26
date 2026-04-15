@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website AdnanTuarita26</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .btn:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">AdnanTuarita26</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="container text-center mt-5" data-aos="fade-up">
+    <h1 class="fw-bold">Halo, Saya AdnanTuarita26 👋</h1>
+    <p class="text-muted">Website dengan animasi modern menggunakan Bootstrap</p>
+    
+    <a href="https://github.com/AdnanTuarita26" class="btn btn-dark">
+        Kunjungi GitHub Saya
+    </a>
+</div>
+
+<!-- Card Section -->
+<div class="container mt-5">
+  <div class="row">
+
+    <div class="col-md-4" data-aos="fade-right">
+      <div class="card shadow">
+        <div class="card-body">
+          <h5>Project 1</h5>
+          <p>Deskripsi project.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="zoom-in">
+      <div class="card shadow">
+        <div class="card-body">
+          <h5>Project 2</h5>
+          <p>Deskripsi project.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="fade-left">
+      <div class="card shadow">
+        <div class="card-body">
+          <h5>Project 3</h5>
+          <p>Deskripsi project.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3 mt-5" data-aos="fade-up">
+    <p>© 2026 AdnanTuarita26</p>
+</footer>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
